@@ -7,7 +7,7 @@ import './styles/Navbar.css'
 import './styles/Home.css'
 import './styles/Components.css'
 ReactDOM.createRoot(document.getElementById('root')).render(
-  <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  <BrowserRouter basename={import.meta.env.BASE_URL} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
     <App />
   </BrowserRouter>
 )
