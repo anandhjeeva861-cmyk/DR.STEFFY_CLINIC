@@ -2,3 +2,9 @@
 .logo{display:flex;align-items:center;flex:0 1 310px;min-width:0}.logo img{display:block;width:100%;height:auto;max-height:58px;object-fit:contain;object-position:left center}.footer-brand img{display:block;width:min(100%,330px);height:auto;padding:5px;background:#fff;border-radius:8px;margin-bottom:1rem}.footer-brand p{max-width:330px}@media(max-width:1150px){.logo{flex-basis:280px}.logo img{max-height:52px}}@media(max-width:480px){.logo{flex-basis:235px}.logo img{max-height:44px}}
 .logo{font-size:1.18rem;font-weight:700;flex-basis:auto;max-width:310px}.logo svg{flex:none;width:25px;height:25px}.footer-brand h3{display:flex;align-items:flex-start;gap:.5rem}.footer-brand h3 svg{flex:none;width:24px;margin-top:.2rem}
 .logo{flex:0 1 310px;max-width:310px;font-size:0}.logo img{display:block;width:100%;height:auto;max-height:58px;object-fit:contain;object-position:left center}.logo svg{display:none}@media(max-width:1150px){.logo{flex-basis:280px}.logo img{max-height:52px}}@media(max-width:480px){.logo{flex-basis:235px}.logo img{max-height:44px}}
+.nav{padding-top:.65rem;padding-bottom:.65rem;box-shadow:0 5px 24px rgba(29,55,42,.035)}
+.nav nav{gap:clamp(.7rem,1.4vw,1.35rem)}
+.nav nav a:not(.btn){font-size:.88rem;font-weight:500}
+.nav nav .btn{padding:.68rem 1.1rem;font-size:.88rem}
+.burger{width:42px;height:42px;display:none;place-items:center;border:1px solid var(--line);border-radius:50%;background:white}
+@media(max-width:1150px){.burger{display:grid}.nav nav.open{padding:.9rem 0 1.1rem}.nav nav a:not(.btn){padding:.25rem .2rem}.nav nav a.active:not(.btn):after{display:none}.nav nav a.active:not(.btn){font-weight:600}}
