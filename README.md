@@ -13,3 +13,4 @@ Before going live:
 - Configure the host to serve index.html for all routes
 "# steffy-siddha-clinic" 
 "# steffy-siddha-clinic" 
+"# DR.STEFFY_CLINIC" 
