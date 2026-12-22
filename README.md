@@ -11,3 +11,4 @@ Before going live:
 - Connect the appointment form to a backend
 - Have the doctor check all medical wording against applicable advertising rules
 - Configure the host to serve index.html for all routes
+"# steffy-siddha-clinic" 
